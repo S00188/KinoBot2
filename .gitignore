@@ -1,0 +1,21 @@
+# --- Maxfiy ma'lumotlar (HECH QACHON git'ga tushmasligi kerak) ---
+backend/.env
+.env
+backend/data/telegram-mtproto-session.txt
+
+# --- Ishlab chiqarish ma'lumotlari (Render'da ham lokal saqlanmaydi,
+# repo'da ham kerak emas — server har safar o'zi yaratadi) ---
+backend/data/db.json
+backend/data/posters/
+backend/data/videos/
+backend/data/banner/
+backend/data/backups/
+backend/logs/
+
+# --- Qayta o'rnatiladigan narsalar ---
+node_modules/
+npm-debug.log*
+
+# --- OS/editor chiqindilari ---
+.DS_Store
+Thumbs.db
